@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update dependency lint-staged to v17.7.1
+      hash: eb5d13dbcf583508ba4369bc23050d87a599ed59
+      body: |
+        Update lint-staged from 17.7.0 to 17.7.1
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 10.0.54
+  title: ""
+  date: 2026-12-26T01:15:23.742Z
+- commits:
     - subject: Update dependency lint-staged to v17.7.0
       hash: 2997dfe6f33fd89604ee5aac9d579cf8489f7470
       body: |
@@ -3605,6 +3618,7 @@
 
 
 
+
                                                                 As balena-lint
                                                                 rejects `new
                                                                 Boolean()`, `new
@@ -3627,6 +3641,7 @@
                                                               body: >
                                                                 
                                                                 
+
 
 
 
@@ -3737,6 +3752,7 @@
                                                               body: >
                                                                 
                                                                 
+
 
 
 
@@ -3983,6 +3999,7 @@
 
 
 
+
                                                                 This also deprecates
                                                                 the legacy version
                                                               footer:
@@ -4011,6 +4028,7 @@
                                                               body: >
                                                                 
                                                                 
+
 
 
 
@@ -4186,6 +4204,7 @@
 
 
 
+
                                                                 We know what type
                                                                 they return and they
                                                                 should be explicitly
@@ -4220,6 +4239,7 @@
                                                               body: >
                                                                 
                                                                 
+
 
 
 
@@ -4438,6 +4458,7 @@
                                                               body: >
                                                                 
                                                                 
+
 
 
 
